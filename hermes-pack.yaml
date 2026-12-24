@@ -1,11 +1,11 @@
 name: hermes-folio
 description: Sheets, Data and Whiteboard for Hermes Desktop. Three plugins that hand work to each other.
 author: Adolanium
-version: 1.0.10
+version: 1.0.11
 plugins:
   - repo: Adolanium/hermes-sheets
-    ref: 6c63095c148ade472a8a9b5d8815ef4ad3f028bc
+    ref: 9ebbc6c3ece33a00d8532abee7fb2a8289401d1e
   - repo: Adolanium/hermes-data
-    ref: ecb09c8997ddec37d657ad478ac11c02923d459e
+    ref: f394a915019c58dec3e81da8f8bd4962f779e10a
   - repo: Adolanium/hermes-whiteboard
-    ref: 6f2c20908ecad17ef23a9d4625d0c4b936564ddf
+    ref: f979e24ce460d9d0891647840ab1e675b7c2553b
